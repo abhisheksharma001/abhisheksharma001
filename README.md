@@ -15,13 +15,21 @@ I build **AI agents that do real work**: voice agents that answer actual phone c
 - **Voice AI at [Ellavox.ai](https://ellavox.ai)**: production voice agents for leasing, logistics, banking and healthcare teams across the US and Canada
 - **Founder, GrowLVL**: an AI automation agency, 40+ production n8n workflows shipped for 14+ clients
 - **Retrieval**: hybrid search (BM25 + vectors + RRF) over 250k+ records, on Weaviate, Pinecone and `sqlite-vec`
-- **Open source**: fixes merged into LightRAG, AVA and ARGUS, and more in review at n8n and Dograh (see below)
+- **Building Fieldjay**: a memory layer for AI agents, in Rust
 
 ---
 
 ### `~/featured`
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>Fieldjay <sub><img src="https://img.shields.io/badge/in%20development-0d1117?style=flat-square&color=5eead4" alt="in development" /></sub></h4>
+      <p><b>Memory for AI agents</b> that behaves like memory: it keeps the promises an agent makes across sessions, replaces stale facts while keeping their history, and erases data provably when asked. One Rust binary and SQLite, embedded next to your agent.</p>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white&labelColor=0d1117" alt="Rust" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white&labelColor=0d1117" alt="SQLite" />
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/abhisheksharma001/shiro">shiro</a></h4>
@@ -59,21 +67,6 @@ I build **AI agents that do real work**: voice agents that answer actual phone c
     </td>
   </tr>
 </table>
-
----
-
-### `~/open-source`
-
-Fixes I've sent to other people's projects.
-
-| Project | | What I fixed |
-|---|---|---|
-| [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+author%3Aabhisheksharma001+is%3Amerged) | <img src="https://img.shields.io/github/stars/HKUDS/LightRAG?style=flat-square&labelColor=0d1117&color=5eead4&label=%E2%98%85" alt="stars" /> | 3 merged: line breaks lost in PPTX parsing, a bad `stream` argument in the lmdeploy query path, WebUI colours for Chinese entity types |
-| [**AVA AI Voice Agent for Asterisk**](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk/pull/956) | <img src="https://img.shields.io/github/stars/hkjarral/AVA-AI-Voice-Agent-for-Asterisk?style=flat-square&labelColor=0d1117&color=5eead4&label=%E2%98%85" alt="stars" /> | Merged: `agent setup` now applies the transport and AudioSocket port you choose |
-| [**ArgusLabs-ai/ARGUS**](https://github.com/ArgusLabs-ai/ARGUS/pulls?q=is%3Apr+author%3Aabhisheksharma001+is%3Amerged) | <img src="https://img.shields.io/github/stars/ArgusLabs-ai/ARGUS?style=flat-square&labelColor=0d1117&color=5eead4&label=%E2%98%85" alt="stars" /> | 4 merged: unknown tool calls, LangGraph `ToolNode` results, non-string dict keys, a lone "0" answer |
-| [**udgamlabs/shruti**](https://github.com/udgamlabs/shruti/pull/5) | <img src="https://img.shields.io/github/stars/udgamlabs/shruti?style=flat-square&labelColor=0d1117&color=5eead4&label=%E2%98%85" alt="stars" /> | Merged: tests, a checksum check and CI for the offline speech-to-text models |
-| [**n8n-io/nod**](https://github.com/n8n-io/nod/pulls?q=is%3Apr+author%3Aabhisheksharma001) | <img src="https://img.shields.io/github/stars/n8n-io/nod?style=flat-square&labelColor=0d1117&color=5eead4&label=%E2%98%85" alt="stars" /> | In review: MCP connections, Whisper language codes, schedules across daylight saving |
-| [**dograh-hq/dograh**](https://github.com/dograh-hq/dograh/pulls?q=is%3Apr+author%3Aabhisheksharma001) | <img src="https://img.shields.io/github/stars/dograh-hq/dograh?style=flat-square&labelColor=0d1117&color=5eead4&label=%E2%98%85" alt="stars" /> | In review: voicemail retries, CSV columns, caller numbers in exports |
 
 ---
 
