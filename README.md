@@ -2,6 +2,13 @@
   <img src="./assets/header.svg" alt="Abhishek Sharma — Building autonomous AI agents & LLM systems" width="100%" />
 </p>
 
+<h1 align="center">Hello, I'm Abhishek 👋</h1>
+
+<p align="center">
+  <a href="mailto:abhishekshar649@gmail.com">Email</a> •
+  <a href="https://www.linkedin.com/in/abhishek-sharma-67999a324">LinkedIn</a>
+</p>
+
 <p align="center">
   <a href="https://github.com/abhisheksharma001?tab=repositories"><img src="https://img.shields.io/badge/Focus-AI%20Agents%20%26%20LLM%20Systems-5eead4?style=flat-square&labelColor=0d1117" alt="Focus" /></a>
   <img src="https://img.shields.io/badge/Approach-Local--first%20%26%20Autonomous-38bdf8?style=flat-square&labelColor=0d1117" alt="Approach" />
@@ -19,7 +26,7 @@ I build **autonomous AI agents and LLM-powered systems** — software that plans
 - MCP ecosystems — wiring agents to GitHub, Composio, Context7 & more
 - Local-first / on-device agents (macOS, Swift) where privacy matters
 
-> Reach me by opening an issue or discussion on any repo below.
+> Open to freelance projects and collaboration: [abhishekshar649@gmail.com](mailto:abhishekshar649@gmail.com)
 
 ---
 
@@ -55,14 +62,14 @@ I build **autonomous AI agents and LLM-powered systems** — software that plans
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/abhisheksharma001/mailflow">mailflow</a></h4>
-      <p>AI-powered <b>email draft generation</b> with a human-in-the-loop workflow — drafts proposed, you stay in control.</p>
-      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0d1117" alt="TypeScript" /></p>
+      <h4><a href="https://github.com/abhisheksharma001/keyprompt">keyprompt</a></h4>
+      <p>Give <b>API keys to AI coding agents</b> without pasting them into the chat. The key goes straight into your OS keychain.</p>
+      <p><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black&labelColor=0d1117" alt="JavaScript" /></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/abhisheksharma001/quill">quill</a></h4>
-      <p>AI <b>draft generation</b> with a HITL workflow — a focused take on assisted writing with approval gates.</p>
-      <p><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white&labelColor=0d1117" alt="TypeScript" /></p>
+      <h4><a href="https://github.com/abhisheksharma001/jev-skill">jev-skill</a></h4>
+      <p>Agent skill for TypeSafe AI's <b>Jev decision model</b>: fit assessment, integration recipes, calibration, and benchmarks.</p>
+      <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white&labelColor=0d1117" alt="Python" /></p>
     </td>
   </tr>
 </table>
@@ -72,8 +79,8 @@ I build **autonomous AI agents and LLM-powered systems** — software that plans
 ### `~/stats`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abhisheksharma001&show_icons=true&hide_border=true&title_color=5eead4&icon_color=38bdf8&text_color=9aa7b4&bg_color=0d1117&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhisheksharma001&layout=compact&hide_border=true&title_color=5eead4&text_color=9aa7b4&bg_color=0d1117&langs_count=8" alt="Top languages" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abhisheksharma001&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abhisheksharma001&theme=github_dark" alt="Top languages" />
 </p>
 
 <p align="center">
