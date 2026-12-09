@@ -15,7 +15,7 @@ I build **AI agents that do real work**: voice agents that answer actual phone c
 - **Voice AI at [Ellavox.ai](https://ellavox.ai)**: production voice agents for leasing, logistics, banking and healthcare teams across the US and Canada
 - **Founder, GrowLVL**: an AI automation agency, 40+ production n8n workflows shipped for 14+ clients
 - **Retrieval**: hybrid search (BM25 + vectors + RRF) over 250k+ records, on Weaviate, Pinecone and `sqlite-vec`
-- **Building Fieldjay**: a memory layer for AI agents, in Rust
+- **Building [memory-kingdom](https://github.com/abhisheksharma001/memory-kingdom)**: a memory layer for AI agents, in Rust
 
 ---
 
@@ -24,7 +24,7 @@ I build **AI agents that do real work**: voice agents that answer actual phone c
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <h4>Fieldjay <sub><img src="https://img.shields.io/badge/in%20development-0d1117?style=flat-square&color=5eead4" alt="in development" /></sub></h4>
+      <h4><a href="https://github.com/abhisheksharma001/memory-kingdom">memory-kingdom</a> <sub><img src="https://img.shields.io/badge/in%20development-0d1117?style=flat-square&color=5eead4" alt="in development" /></sub></h4>
       <p><b>Memory for AI agents</b> that behaves like memory: it keeps the promises an agent makes across sessions, replaces stale facts while keeping their history, and erases data provably when asked. One Rust binary and SQLite, embedded next to your agent.</p>
       <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white&labelColor=0d1117" alt="Rust" />
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white&labelColor=0d1117" alt="SQLite" />
