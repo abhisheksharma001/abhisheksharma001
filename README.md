@@ -50,4 +50,4 @@ By project: <!--LINKS-->[n8n-io/nod](https://github.com/n8n-io/nod/pulls?q=is%3A
   <img src="./assets/skyline-day.svg" width="100%" alt="A 3D skyline of the last year of GitHub contributions, one block per day">
 </picture>
 
-That is <!--YEAR-->3,281<!--/YEAR--> contributions. The bricks and the skyline rebuild themselves every day with [one small script](./scripts/update.mjs).
+That is <!--YEAR-->2,666<!--/YEAR--> contributions. The bricks and the skyline rebuild themselves every day with [one small script](./scripts/update.mjs).
