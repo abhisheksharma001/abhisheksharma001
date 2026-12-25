@@ -28,9 +28,9 @@ I came to code from n8n workflows and prompt engineering, so I think in pipeline
 
 The smiling computer is [shiro](https://github.com/abhisheksharma001/shiro), an agent that lives on your Mac (Swift, alpha).
 
-## <!--PRS-->142<!--/PRS--> pull requests merged into other people's projects
+## <!--PRS-->144<!--/PRS--> pull requests merged into other people's projects
 
-One brick each, across <!--REPOS-->11<!--/REPOS--> projects. My own repos and my employer's are not counted.
+One brick each, across <!--REPOS-->12<!--/REPOS--> projects. My own repos and my employer's are not counted.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wall-night.svg">
@@ -39,7 +39,7 @@ One brick each, across <!--REPOS-->11<!--/REPOS--> projects. My own repos and my
 
 <details><summary>Read them on GitHub</summary><br>
 
-By project: <!--LINKS-->[n8n-io/nod](https://github.com/n8n-io/nod/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [ArgusLabs-ai/ARGUS](https://github.com/ArgusLabs-ai/ARGUS/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [icodehq/icode-dive](https://github.com/icodehq/icode-dive/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [dograh-hq/dograh](https://github.com/dograh-hq/dograh/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [Get-Concord-AI/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [udgamlabs/shruti](https://github.com/udgamlabs/shruti/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [SakanaAI/SakanaCode](https://github.com/SakanaAI/SakanaCode/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [hkjarral/AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001)<!--/LINKS-->
+By project: <!--LINKS-->[n8n-io/nod](https://github.com/n8n-io/nod/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [ArgusLabs-ai/ARGUS](https://github.com/ArgusLabs-ai/ARGUS/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [icodehq/icode-dive](https://github.com/icodehq/icode-dive/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [dograh-hq/dograh](https://github.com/dograh-hq/dograh/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [reticlehq/reticle](https://github.com/reticlehq/reticle/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [Get-Concord-AI/concord-mcp](https://github.com/Get-Concord-AI/concord-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [udgamlabs/shruti](https://github.com/udgamlabs/shruti/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [HarnessRouter/harnessrouter](https://github.com/HarnessRouter/harnessrouter/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [SakanaAI/SakanaCode](https://github.com/SakanaAI/SakanaCode/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [hkjarral/AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001), [morluto/rea](https://github.com/morluto/rea/pulls?q=is%3Apr+is%3Amerged+author%3Aabhisheksharma001)<!--/LINKS-->
 
 </details>
 
@@ -50,4 +50,4 @@ By project: <!--LINKS-->[n8n-io/nod](https://github.com/n8n-io/nod/pulls?q=is%3A
   <img src="./assets/skyline-day.svg" width="100%" alt="A 3D skyline of the last year of GitHub contributions, one block per day">
 </picture>
 
-That is <!--YEAR-->2,666<!--/YEAR--> contributions. The bricks and the skyline rebuild themselves every day with [one small script](./scripts/update.mjs).
+That is <!--YEAR-->2,669<!--/YEAR--> contributions. The bricks and the skyline rebuild themselves every day with [one small script](./scripts/update.mjs).
